@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Browse — ComicVerse Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/comics.js" defer></script>
+  <script src="js/browse.js" defer></script>
+</head>
+<body class="site">
+  <header class="site-header">
+    <div class="brand"><a href="index.html">ComicVerse Hub</a></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel controls">
+      <div>
+        <label>Search: <input id="search" placeholder="title or character"></label>
+      </div>
+      <div>
+        <label>Publisher:
+          <select id="filter-publisher"><option value="">All</option></select>
+        </label>
+        <label>Genre:
+          <select id="filter-genre"><option value="">All</option></select>
+        </label>
+        <label>Sort:
+          <select id="sort"><option value="title">Title (A-Z)</option><option value="price">Price (Low-High)</option><option value="date">Release Date (Newest)</option></select>
+        </label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div id="catalog" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© ComicVerse Hub — simulated storefront • Static demo</p>
+  </footer>
+</body>
+</html>
